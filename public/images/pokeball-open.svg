@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+  <!-- Bottom half -->
+  <path d="M50,95 A45,45 0 0,1 5,50 H95 A45,45 0 0,1 50,95" fill="#ffffff"/>
+  <!-- Border bottom -->
+  <path d="M5,50 A45,45 0 0,0 50,95 A45,45 0 0,0 95,50" fill="none" stroke="#000000" stroke-width="5"/>
+  <!-- Middle line -->
+  <path d="M5,50 h90" stroke="#000000" stroke-width="5"/>
+  <!-- Center circle outer -->
+  <circle cx="50" cy="50" r="15" fill="#ffffff" stroke="#000000" stroke-width="5"/>
+  <!-- Center circle inner -->
+  <circle cx="50" cy="50" r="8" fill="#ffffff" stroke="#000000" stroke-width="2"/>
+  <!-- Top half (open) -->
+  <path d="M50,5 A45,45 0 0,1 95,50 H5 A45,45 0 0,1 50,5" fill="#ff0000" transform="translate(0, -20) rotate(-25 50 50)"/>
+  <!-- Border top (open) -->
+  <path d="M5,50 A45,45 0 0,1 50,5 A45,45 0 0,1 95,50" fill="none" stroke="#000000" stroke-width="5" transform="translate(0, -20) rotate(-25 50 50)"/>
+</svg>
